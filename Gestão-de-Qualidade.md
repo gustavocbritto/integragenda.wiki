@@ -33,7 +33,7 @@ Para manter o acompanhamento foi criado um documento de versionamento, matriz de
 
 Para auxiliar na organização estamos usando o GitHub para armazenamento do código, o Slack para centralizar a comunicação entre os desenvolvedores e controle dos updates feitos no GitHub, e todo o projeto foi feito através do uso da metodologia Scrum e para isso foi usado o Taiga para facilitar a organização do Scrum e gerar o Burndown do projeto. 
 
-## *Travis, Sonar e BDD
+## *Travis, Sonar e BDD*
 
 Para os teste estamos usando o *BDD*, que é uma linguagem usada no processo de desenvolvimento de softwares. Desenvolvedores usam sua língua nativa em combinação com a linguagem ubíqua, na qual lhes permite concentrar nas razões pelas quais o código deve ser criado, e não em detalhes técnicos, além de minimizar traduções entre a linguagem técnica na qual o código é escrito e outras linguagens de domínio, usuários, clientes, gerência do projeto. Por exemplo, aplicamos nossas histórias do ProductBacklog para criar estes teste. Também estamos usando o *Travis* para compilar cada alteração que fizermos ao branch master, para garantir a integridade do código e o *Sonar* para fazer a analise estática.
 
