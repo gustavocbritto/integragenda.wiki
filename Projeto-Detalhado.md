@@ -27,11 +27,46 @@ Figura 1. Diagrama do Projeto
 
 # 4. Padrões de Projeto
 
-O Padrão <b>observer</b> será utilizado para que a pessoas que alugou a sala, saiba quando e quem confirmou presença no evento.<br>
 
-O padrão <b>Singleton</b> será usado na classe de controle para que ele, e somente ele, gerencie as atividades do sistema.<br>
+<b>Singleton</b>
 
-O padrão <b>Comando</b> é utilizado para as requisições do usuário. Nele irá ser enviado o usuário que fez a requisição e acordo com o tipo do comando, o sistema saberá o que o usuárioquer.<br>
+Este padrão garante a existência de apenas uma instância de uma classe, mantendo um ponto global de acesso ao seu objeto.
+Singleton é usado no bean de controle, como o controleSalasBean, ControleMinhasSalasBean e Usuario através do @SessionScoped
+
+
+### Exemplo de onde usamos:
+Colocamos a annotation SessionScoped na classeMinhasSalasBean.
+![Ft1](http://image.prntscr.com/image/34b7f4633b844f189fbdfaa51f95c2ac.png)
+
+Assim, ao declarar essa classe em uma outra classe (no exemplo no editSalaBean), nós podemos usar a mesma instância original da classe
+![Ft2](http://image.prntscr.com/image/03da1cd9da554117a7a7c8f57c0dd1f9.png)
+
+<b>Decorator</b>
+
+
+É um padrão de projeto de software que permite adicionar um comportamento a um objeto já existente em tempo de execução, ou seja, agrega dinamicamente responsabilidades adicionais a um objeto. Decorators oferecem uma alternativa flexível ao uso de herança para estender uma funcionalidade, com isso adiciona-se uma responsabilidade ao objeto e não à classe.
+Usamos quando criamos um template, e adicionamos o  ui:insert, podendo manter um template igual, porém com funcionalidades individuais de cada página.
+
+
+### Exemplo de onde usamos:
+Nós usamos esse padrão quando criamos templates no xhtml. 
+Temos um template geral que define o corpo de todas as páginas.
+![Ft3](http://image.prntscr.com/image/50dfeb74acac4767b6b5b1538541abb2.png)
+
+Dentro desse template temos ainda outro template que é o cabeçalho das paginas:
+
+![Ft4](http://image.prntscr.com/image/ee18170af6f146ee8876395b60199c05.png)
+Assim, ao criamos uma página, nós adicionamos recursos dinamicamente as páginas:
+![Ft5](http://image.prntscr.com/image/10c97bbd7d0a46a691c7df412849f8ef.png)
+
+<b> MVC </b>
+
+Esse padrão será explicado no capitulo 5.
+Aqui será mostrado como ficou nossa organização:
+![Ft6](http://image.prntscr.com/image/23ccf8ef1fbe4f85be11b86cec64c6b3.png)
+![Ft7](http://image.prntscr.com/image/ee06ca95f35a411da8e427de581ffb01.png)
+
+
 
 # 5. Arquitetura
 Nessa seção será mostrada a arquitetura utilizada no sistema.<br>
